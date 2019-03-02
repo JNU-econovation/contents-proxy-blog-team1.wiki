@@ -1,7 +1,7 @@
 - templates
- -- /index.html -> 글 목록 화면
- -- /form.html -> 글 등록 화면
- -- /show.html -> 글 보기 화면
+ 1. /index.html -> 글 목록 화면
+ 2. /form.html -> 글 등록 화면
+ 3. /show.html -> 글 보기 화면
 
 - exception/FileNotFoundException.java
 
