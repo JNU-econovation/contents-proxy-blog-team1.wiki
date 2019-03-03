@@ -1,14 +1,24 @@
-- templates
- 1. /index.html -> 글 목록 화면
- 2. /form.html -> 글 등록 화면
- 3. /show.html -> 글 보기 화면
+* templates/
+  * index.html -> 글 목록 화면
+  * form.html -> 글 등록 화면
+  * show.html -> 글 보기 화면
 
-- exception/GithubFileNotFoundException.java
+- exception/
 
-- utils/EgitUtil.java
+  * GithubFileNotFoundException.java
+  * UndefinedImageExtension.java
 
-- model/Post.java -> [@entity](https://github.com/entity)
+- utils/
 
-- controller/PostController.java -> [@controller](https://github.com/controller)사용
+  * EgitUtil.java
 
-- exception/FileNotFoundException.java
+- model/
+
+  * Post.java -> [@entity](https://github.com/entity)
+  * Hashtag.java
+
+- controller/
+
+  * PostController.java -> [@controller](https://github.com/controller)사용
+
+  
